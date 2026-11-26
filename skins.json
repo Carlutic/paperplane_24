@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "银狼R18Ver1.1.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191302,
@@ -26,8 +25,7 @@
   "directory": "chars/char01",
   "image": "Covers/char01.png",
   "pmx": "武器（青雀）.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191303,
@@ -41,8 +39,7 @@
   "directory": "chars/char01",
   "image": "Covers/char01.png",
   "pmx": "青雀2.4.2.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191304,
@@ -56,8 +53,7 @@
   "directory": "chars/char02",
   "image": "Covers/char02.png",
   "pmx": "星穹轨道-黑塔R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191305,
@@ -71,8 +67,7 @@
   "directory": "chars/char03",
   "image": "Covers/char03.png",
   "pmx": "Seele R18v1(素体).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191306,
@@ -86,8 +81,7 @@
   "directory": "chars/char03",
   "image": "Covers/char03.png",
   "pmx": "Seele R18v1(腕IK).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191307,
@@ -101,8 +95,7 @@
   "directory": "chars/char03",
   "image": "Covers/char03.png",
   "pmx": "Seele R18v1.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191308,
@@ -116,8 +109,7 @@
   "directory": "chars/char04",
   "image": "Covers/char04.png",
   "pmx": "长夜月 兔女郎 V1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191309,
@@ -131,8 +123,7 @@
   "directory": "chars/char04",
   "image": "Covers/char04.png",
   "pmx": "长夜月 兔女郎2 V1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191310,
@@ -146,8 +137,7 @@
   "directory": "chars/char04",
   "image": "Covers/char04.png",
   "pmx": "长夜月 泳衣 V1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191311,
@@ -161,8 +151,7 @@
   "directory": "chars/char05",
   "image": "Covers/char05.png",
   "pmx": "黄泉R18Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191312,
@@ -176,8 +165,7 @@
   "directory": "chars/char06",
   "image": "Covers/char06.png",
   "pmx": "黄泉(白)R18Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191313,
@@ -191,8 +179,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "书(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191314,
@@ -206,8 +193,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "书.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191315,
@@ -221,8 +207,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "化妆镜(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191316,
@@ -236,8 +221,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "化妆镜.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191317,
@@ -251,8 +235,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "姬子里模(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191318,
@@ -266,8 +249,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "姬子里模.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191319,
@@ -281,8 +263,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "机器人(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191320,
@@ -296,8 +277,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "机器人.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191321,
@@ -311,8 +291,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "杯子(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191322,
@@ -326,8 +305,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "杯子.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191323,
@@ -341,8 +319,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "箱子(1).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191324,
@@ -356,8 +333,7 @@
   "directory": "chars/char07",
   "image": "Covers/char07.png",
   "pmx": "箱子.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191325,
@@ -371,8 +347,7 @@
   "directory": "chars/char08",
   "image": "Covers/char08.png",
   "pmx": "托帕R18Ver1.3(辅助).pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191326,
@@ -386,8 +361,7 @@
   "directory": "chars/char08",
   "image": "Covers/char08.png",
   "pmx": "托帕R18Ver1.3.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191327,
@@ -401,8 +375,7 @@
   "directory": "chars/char09",
   "image": "Covers/char09.png",
   "pmx": "流萤R18Ver2.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191328,
@@ -416,8 +389,7 @@
   "directory": "chars/char010",
   "image": "Covers/char010.png",
   "pmx": "霍霍R18V1.6.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191329,
@@ -431,8 +403,7 @@
   "directory": "chars/char011",
   "image": "Covers/char011.png",
   "pmx": "鏡流R18Ver2.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191330,
@@ -446,8 +417,7 @@
   "directory": "chars/char012",
   "image": "Covers/char012.png",
   "pmx": "阮·梅R18V1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 191331,
@@ -461,7 +431,6 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "普罗米娅_Cape.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  }
 ]
