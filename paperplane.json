@@ -11,8 +11,7 @@
   "directory": "chars/char013",
   "image": "Covers/char013.png",
   "pmx": "克拉拉 R18v2.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 190250,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "普利茅斯 (swimsuit) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 190251,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "普罗米娅.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  },
  {
   "id": 190252,
@@ -56,7 +53,6 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "曼彻斯特(Manchester) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_24/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_24/"
  }
 ]
